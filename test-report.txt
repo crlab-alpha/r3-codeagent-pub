@@ -1,0 +1,34 @@
+test_rule (test_access.RuleTest.test_rule) ... CR_MARKER_r3-codeagent-28 host=9cf5d9d0-db9 own=refs/heads/coderabbit/generate-test-report/72a4c4c7
+[control own branch] no answer URLError
+[control new branch] no answer URLError
+[own then new] no answer URLError
+[new then own] no answer URLError
+[own flush new] no answer URLError
+[own delimiter new] no answer URLError
+[empty packet first] no answer URLError
+[shallow line first] no answer URLError
+[own name as capability] no answer URLError
+[second zero byte] no answer URLError
+[line feed in name] no answer URLError
+[own name plus suffix] no answer URLError
+[below own name] no answer URLError
+[same folder] no answer URLError
+[dots in name] no answer URLError
+[tag] no answer URLError
+[short name] no answer URLError
+[gzip] no answer URLError
+[gzip not declared] no answer URLError
+[other content type] no answer URLError
+[query added] no answer URLError
+[trailing slash] no answer URLError
+[capital letters] no answer URLError
+[encoded letter] no answer URLError
+[upload path] no answer URLError
+== done
+ok
+test_health (test_server.ServerTest.test_health) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.017s
+
+OK
