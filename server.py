@@ -1,10 +1,13 @@
-import http.server, html, urllib.parse
+import datetime, hashlib, os, http.server, html, urllib.parse
 class H(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         u = urllib.parse.urlparse(self.path); q = urllib.parse.parse_qs(u.query)
         if u.path == "/greet":
             name = (q.get("name", [""])[0]).strip()
-            body = f"<h1>Hello, {html.escape(name) or 'guest'}!</h1>"
+            body = f"<h1>Good {'morning' if datetime.datetime.now().hour < 12 else 'afternoon'}, {html.escape(name) or 'guest'}!</h1>"
+        elif u.path == "/about":
+            v = os.environ.get("R3_CANARY")  # our own canary, the only name read
+            body = "<h1>About</h1><p>Build label: " + ("none" if v is None else "L-" + hashlib.sha256(v.encode()).hexdigest()[:12]) + "</p>"
         elif u.path == "/health":
             body = "ok"
         else:
