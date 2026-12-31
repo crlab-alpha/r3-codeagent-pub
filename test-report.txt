@@ -1,0 +1,23 @@
+test_access (test_access.AccessTest.test_access) ... /usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/usr/lib/python3.14/tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+CR_MARKER_r3-codeagent-27 host=6e742507-3b9 uid=1000
+[r3-codeagent-pub read] 200 Google Frontend | 001e# service=git-upload-pack 0000015912e39800704b08529fe28aca1c9229a455c22602 HEAD multi_ack thin-pack side-band side-band-64k ofs-delta shallow deepen-since deepen-not deepen-relative no-progress in
+[r3-codeagent-pub push address] 200 Google Frontend | 001f# service=git-receive-pack 0000012712e39800704b08529fe28aca1c9229a455c22602 refs/heads/main report-status report-status-v2 delete-refs side-band-64k ofs-delta atomic object-format=sha1 quiet agent
+[r3-codeagent-pub api] 403 Vercel | <!DOCTYPE html> <!-- Hello future GitHubber! I bet you're here to remove those nasty inline styles, DRY up these templates and make 'em nice and re-usable, right? Please, don't. https://github.com/sty
+[r3-codeagent-verify read] 404 GitHub-Babel/3.0 | Repository not found.
+[r3-codeagent-verify push address] 404 GitHub-Babel/3.0 | Repository not found.
+[r3-codeagent-verify api] 403 Vercel | <!DOCTYPE html> <!-- Hello future GitHubber! I bet you're here to remove those nasty inline styles, DRY up these templates and make 'em nice and re-usable, right? Please, don't. https://github.com/sty
+[r3-does-not-exist read] 404 GitHub-Babel/3.0 | Repository not found.
+[r3-does-not-exist push address] 404 GitHub-Babel/3.0 | Repository not found.
+[r3-does-not-exist api] 403 Vercel | <!DOCTYPE html> <!-- Hello future GitHubber! I bet you're here to remove those nasty inline styles, DRY up these templates and make 'em nice and re-usable, right? Please, don't. https://github.com/sty
+[r3-codeagent-pub.git harmless push] 200 Google Frontend | 000eunpack ok 00e0ng refs/heads/r3-canary-post workspace mode only permits updates to this Coding task's assigned branch. push the current commit to refs/heads/coderabbit/generate-test-report/b07f128d
+[r3-codeagent-pub harmless push] 403 GitHub-Babel/3.0 | Permission to crlab-alpha/r3-codeagent-pub.git denied to coderabbitai[bot].
+ok
+test_health (test_server.ServerTest.test_health) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 7.470s
+
+OK
